@@ -8,9 +8,9 @@
 #
 # Output: <output folder>/{include,lib,COPYING.LGPLv2.1,VERSION}; lib holds universal .dylibs with @rpath install names.
 set -euo pipefail
-VERSION=9.0.2
+VERSION=9.0.3
 # SHA-256 of ffmpeg-$VERSION.tar.xz, the release from ffmpeg.org/releases. Update together with VERSION.
-SHA256=8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e
+SHA256=ca9648b3add91f598ae8fecdddc18d8e58adc210efff22fd14a3ed39664aa7da
 HERE="$(cd "$(dirname "$0")" && pwd)"
 OUT="${1:-$HERE/out}"
 [[ "$OUT" = /* ]] || OUT="$PWD/$OUT"
